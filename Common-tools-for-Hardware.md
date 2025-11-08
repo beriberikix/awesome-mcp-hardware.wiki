@@ -20,7 +20,7 @@ Ideas for future MCP servers and clients.
 * Cppcheck
 
 **JTAG/SWD Debug Probes**
-* Segger J-Link
+* Segger J-Link; [py](https://github.com/square/pylink)
 * Lauterbach TRACE32
 * ARM Keil ULINK / DSTREAM
 * ST-Link
@@ -48,6 +48,7 @@ Ideas for future MCP servers and clients.
 * Sigrok
 * saleae
 * Digilent WaveForm; [py](https://github.com/mariusgreuel/dwfpy)
+* NI; [py](https://github.com/ni?q=&type=all&language=python&sort=)
 * Virtual instrument software architecture (VISA); [py](https://github.com/pyvisa/pyvisa)
 
 # Clients 
