@@ -47,8 +47,8 @@ Ideas for future MCP servers and clients.
 **Test Equipment**
 * Sigrok
 * saleae
-* Digilent WaveForm
-* Virtual instrument software architecture (VISA)
+* Digilent WaveForm; [py](https://github.com/mariusgreuel/dwfpy)
+* Virtual instrument software architecture (VISA); [py](https://github.com/pyvisa/pyvisa)
 
 # Clients 
 
