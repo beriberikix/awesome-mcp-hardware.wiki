@@ -50,6 +50,7 @@ Ideas for future MCP servers and clients.
 * Digilent WaveForm; [py](https://github.com/mariusgreuel/dwfpy)
 * NI; [py](https://github.com/ni?q=&type=all&language=python&sort=)
 * Virtual instrument software architecture (VISA); [py](https://github.com/pyvisa/pyvisa)
+* SCPI; [py](https://github.com/eelab-dev/pyscpi), [c](https://github.com/j123b567/scpi-parser)
 
 # Clients 
 
