@@ -51,6 +51,7 @@ Ideas for future MCP servers and clients.
 * NI; [py](https://github.com/ni?q=&type=all&language=python&sort=)
 * Virtual instrument software architecture (VISA); [py](https://github.com/pyvisa/pyvisa)
 * SCPI; [py](https://github.com/eelab-dev/pyscpi), [c](https://github.com/j123b567/scpi-parser)
+* LXI; [c](https://github.com/lxi-tools/lxi-tools)
 
 # Clients 
 
