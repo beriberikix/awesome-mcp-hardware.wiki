@@ -55,7 +55,7 @@ Ideas for future MCP servers and clients.
 * LXI; [c](https://github.com/lxi-tools/lxi-tools)
 
 # Other
-* [pylabrobo](https://github.com/PyLabRobot/pylabrobot)
+* [pylabrobot](https://github.com/PyLabRobot/pylabrobot)
 
 # Clients 
 
