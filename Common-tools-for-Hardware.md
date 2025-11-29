@@ -31,6 +31,7 @@ Ideas for future MCP servers and clients.
 * OpenOCD
 * probe-rs
 * pyocd
+* Ghidra; [py](https://pypi.org/project/pyghidra/)
 
 **Programming Software**
 * Arduino CLI
