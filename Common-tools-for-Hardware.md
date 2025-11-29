@@ -54,6 +54,9 @@ Ideas for future MCP servers and clients.
 * SCPI; [py](https://github.com/eelab-dev/pyscpi), [c](https://github.com/j123b567/scpi-parser)
 * LXI; [c](https://github.com/lxi-tools/lxi-tools)
 
+# Other
+* [pylabrobo](https://github.com/PyLabRobot/pylabrobot)
+
 # Clients 
 
 **Integrated Development Environments (IDEs)**
