@@ -56,6 +56,7 @@ Ideas for future MCP servers and clients.
 
 # Other
 * [pylabrobot](https://github.com/PyLabRobot/pylabrobot)
+* [labgrid](https://labgrid.org/)
 
 # Clients 
 
