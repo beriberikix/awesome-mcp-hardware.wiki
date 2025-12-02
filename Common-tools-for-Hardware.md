@@ -32,6 +32,7 @@ Ideas for future MCP servers and clients.
 * probe-rs
 * pyocd
 * Ghidra; [py](https://pypi.org/project/pyghidra/)
+* binwalk
 
 **Programming Software**
 * Arduino CLI
